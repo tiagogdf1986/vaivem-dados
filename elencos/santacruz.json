@@ -1,4 +1,4 @@
-{"v":1,"clube":"Santa Cruz","editado":"2026-12-25T05:28:04Z","conferido":"25/12/2026","jogadores":[
+{"v":1,"clube":"Santa Cruz","editado":"2026-12-25T21:19:38Z","conferido":"25/12/2026","jogadores":[
 {"no":"2","nome":"Thiago Ennes","w":"Thiago Ennes","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"3","nome":"Eurico","w":"Eurico (footballer, born 1994)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"4","nome":"William Alves","w":"William Alves (footballer, born 1987)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"capitão","g":"principal","foto":""},
@@ -17,5 +17,6 @@
 {"no":"","nome":"Ricardo Graça","w":"Ricardo Graça","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Ricardo_Queiroz_de_Alencastro_Gra%C3%A7a.jpg/120px-Ricardo_Queiroz_de_Alencastro_Gra%C3%A7a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"","nome":"Guilherme","w":"Guilherme (footballer, born April 1990)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"","nome":"Igor Inocêncio","w":"Igor Inocêncio","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
-{"no":"","nome":"Kauan Lindes","w":"Kauan Lindes","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""}
+{"no":"","nome":"Kauan Lindes","w":"Kauan Lindes","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
+{"no":"","nome":"Andre Shinyashiki","w":"Andre Shinyashiki","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""}
 ]}
