@@ -1,4 +1,4 @@
-{"v":1,"clube":"Athletico-PR","editado":"2026-12-16T07:09:43Z","conferido":"22/09/2026","jogadores":[
+{"v":1,"clube":"Athletico-PR","editado":"2026-12-26T06:36:04Z","conferido":"22/09/2026","jogadores":[
 {"no":"1","nome":"Mycael","w":"Mycael","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"2","nome":"Gilberto dos Santos","w":"Gilberto (footballer, born 2005)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado por Palmeiras","g":"principal","foto":""},
 {"no":"3","nome":"Léo Pelé","w":"Léo Pelé","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/S%C3%A9rie_A_-_S%C3%83O_PAULO_0_X_0_JUVENTUDE_-_L%C3%A9o_Pel%C3%A9_com_a_bola.jpg/120px-S%C3%A9rie_A_-_S%C3%83O_PAULO_0_X_0_JUVENTUDE_-_L%C3%A9o_Pel%C3%A9_com_a_bola.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
@@ -39,7 +39,6 @@
 {"no":"73","nome":"Rikelme","w":"Rikelme de Almeida","pos":"FW","pais":"Estados Unidos","flag":"🇺🇸","obs":"","g":"base","foto":""},
 {"no":"76","nome":"Maksym Voronov","w":"Maksym Voronov","pos":"GK","pais":"Ucrânia","flag":"🇺🇦","obs":"","g":"base","foto":""},
 {"no":"80","nome":"Carlos Eduardo","w":"Carlos Eduardo Souza de Barros","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
-{"no":"","nome":"Mateo Gamarra","w":"Mateo Gamarra","pos":"DF","pais":"Paraguai","flag":"🇵🇾","obs":"emprestado a Olimpia até 31/12/2026","g":"emprestados","foto":""},
 {"no":"","nome":"Habraão","w":"Habraão","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Sport Recife até 30/11/2026","g":"emprestados","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Habra%C3%A3o_2023.png/120px-Habra%C3%A3o_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"","nome":"Raul","w":"Raul (footballer, born 1996)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Cuiabá 30/11/2026","g":"emprestados","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Raul_-_Brasileir%C3%A3o_S%C3%A9rie_A-_Bragantino_4_x_2_Coritiba_-_52150853562_%28cropped%29.jpg/120px-Raul_-_Brasileir%C3%A3o_S%C3%A9rie_A-_Bragantino_4_x_2_Coritiba_-_52150853562_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"","nome":"Romeo Benítez","w":"Romeo Benítez","pos":"FW","pais":"Paraguai","flag":"🇵🇾","obs":"emprestado a Olimpia até 30/06/2027","g":"emprestados","foto":""},
