@@ -1,4 +1,4 @@
-{"v":1,"clube":"Athletico-PR","editado":"2026-12-26T06:36:04Z","conferido":"22/09/2026","jogadores":[
+{"v":1,"clube":"Athletico-PR","editado":"2026-12-27T15:54:01Z","conferido":"27/12/2026","jogadores":[
 {"no":"1","nome":"Mycael","w":"Mycael","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"2","nome":"Gilberto dos Santos","w":"Gilberto (footballer, born 2005)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado por Palmeiras","g":"principal","foto":""},
 {"no":"3","nome":"Léo Pelé","w":"Léo Pelé","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/S%C3%A9rie_A_-_S%C3%83O_PAULO_0_X_0_JUVENTUDE_-_L%C3%A9o_Pel%C3%A9_com_a_bola.jpg/120px-S%C3%A9rie_A_-_S%C3%83O_PAULO_0_X_0_JUVENTUDE_-_L%C3%A9o_Pel%C3%A9_com_a_bola.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
@@ -16,7 +16,6 @@
 {"no":"18","nome":"Kerwin Vargas","w":"Kerwin Vargas","pos":"FW","pais":"Colômbia","flag":"🇨🇴","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Kerwin_Vargas_NYCFC_v_Charlotte_20_Sep_2025-055_%28cropped%29.jpg/120px-Kerwin_Vargas_NYCFC_v_Charlotte_20_Sep_2025-055_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"19","nome":"Jorge Rivaldo","w":"Jorge Rivaldo","pos":"FW","pais":"Colômbia","flag":"🇨🇴","obs":"","g":"principal","foto":""},
 {"no":"21","nome":"Leozinho","w":"Leozinho (footballer, born 1998)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
-{"no":"22","nome":"Carlos Terán","w":"Carlos Terán","pos":"DF","pais":"Colômbia","flag":"🇨🇴","obs":"","g":"principal","foto":""},
 {"no":"23","nome":"Santos","w":"Santos (footballer, born 1990)","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"capitão; emprestado por Fortaleza","g":"principal","foto":""},
 {"no":"25","nome":"Dantas","w":"Dantas (footballer)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado por Novorizontino","g":"principal","foto":""},
 {"no":"26","nome":"Claudinho","w":"Claudinho (footballer, born 2005)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
@@ -30,6 +29,7 @@
 {"no":"53","nome":"Dudu Kogitzki","w":"Dudu (footballer, born 2006)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"63","nome":"Riquelme","w":"Riquelme (footballer, born 2005)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"70","nome":"Renan Peixoto","w":"Renan Peixoto","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Treino_AD_S%C3%A3o_Caetano_-_06-02-2021_-_Renan_%28cropped%29.jpg/120px-Treino_AD_S%C3%A3o_Caetano_-_06-02-2021_-_Renan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
+{"no":"","nome":"Luan Cândido","w":"Luan Cândido","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632089527%29.jpg/120px-S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632089527%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"15","nome":"Kauan Alemão","w":"Kauan Alemão","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado por Novorizontino","g":"base","foto":""},
 {"no":"36","nome":"Arthur Monteiro","w":"Arthur Rodrigues Monteiro","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
 {"no":"41","nome":"Vitinho","w":"Victor Vinicius Teodoro Ferraz","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
