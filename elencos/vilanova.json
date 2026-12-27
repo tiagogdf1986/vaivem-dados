@@ -1,4 +1,4 @@
-{"v":1,"clube":"Vila Nova","editado":"2026-12-21T13:55:26Z","conferido":"21/12/2026","jogadores":[
+{"v":1,"clube":"Vila Nova","editado":"2026-12-27T06:59:56Z","conferido":"27/12/2026","jogadores":[
 {"no":"1","nome":"Helton Leite","w":"Helton Leite","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Helton_Leite_2020.png/120px-Helton_Leite_2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"3","nome":"Tiago Pagnussat","w":"Tiago Pagnussat","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"4","nome":"Douglas Mendes","w":"Douglas Mendes (footballer, born 2004)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/FC_Liefering_gegen_FC_Admira_Wacker_M%C3%B6dling_%282023-10-09%29_09.jpg/120px-FC_Liefering_gegen_FC_Admira_Wacker_M%C3%B6dling_%282023-10-09%29_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
@@ -29,6 +29,7 @@
 {"no":"","nome":"César Martins","w":"César Martins","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"","nome":"Lourenço","w":"Lourenço (footballer)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"","nome":"André Luis Silva","w":"André Luis (footballer, born 1994)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Andr%C3%A9_Luis_%28footballer%2C_born_1994%29_2024-08-04_%28cropped%29.jpg/120px-Andr%C3%A9_Luis_%28footballer%2C_born_1994%29_2024-08-04_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
+{"no":"","nome":"Fabinho","w":"Fabinho (footballer, born 1999)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Botafogo-SP_1x1_Am%C3%A9rica-MG_04_-_Fabinho.jpg/120px-Botafogo-SP_1x1_Am%C3%A9rica-MG_04_-_Fabinho.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"25","nome":"Miguel Delfino","w":"","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
 {"no":"26","nome":"Luiz Eduardo","w":"","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
 {"no":"27","nome":"Lucas Soares","w":"","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},

@@ -1,4 +1,4 @@
-{"v":1,"clube":"CRB","editado":"2026-12-26T14:47:04Z","conferido":"24/12/2026","jogadores":[
+{"v":1,"clube":"CRB","editado":"2026-12-27T06:54:14Z","conferido":"27/12/2026","jogadores":[
 {"no":"1","nome":"Vitor Caetano","w":"Vitor Caetano","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"8","nome":"Crystopher","w":"","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado por Boavista","g":"principal","foto":""},
 {"no":"9","nome":"João Neto","w":"João Neto (footballer, born July 2003)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"emprestado por Fluminense","g":"principal","foto":""},
@@ -23,6 +23,7 @@
 {"no":"","nome":"Anderson Dias","w":"","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"","nome":"Breno","w":"Breno (footballer, born 2000)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"","nome":"Caio Matheus","w":"Caio Matheus","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
+{"no":"","nome":"Robert Santos","w":"Robert Santos (footballer)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"","nome":"Carlos Hernández","w":"","pos":"FW","pais":"Panamá","flag":"🇵🇦","obs":"emprestado por Veraguas United","g":"principal","foto":""},
 {"no":"","nome":"Cândido","w":"","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"outros","foto":""},
 {"no":"","nome":"Pablo","w":"","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"outros","foto":""},
