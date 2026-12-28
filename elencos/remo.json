@@ -1,4 +1,4 @@
-{"v":1,"clube":"Remo","editado":"2026-12-23T20:46:43Z","conferido":"17/12/2026","jogadores":[
+{"v":1,"clube":"Remo","editado":"2026-12-28T20:16:15Z","conferido":"17/12/2026","jogadores":[
 {"no":"4","nome":"Matheus Felipe","w":"Matheus Felipe (footballer, born 1998)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"7","nome":"Jajá","w":"Jajá Silva","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"9","nome":"Ítalo Carvalho","w":"Ítalo Carvalho","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
@@ -16,8 +16,5 @@
 {"no":"88","nome":"Marcelo Rangel","w":"Marcelo Rangel","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Marcelo_Rangel.jpg/120px-Marcelo_Rangel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"94","nome":"Ygor Vinhas","w":"Ygor Vinhas","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"20","nome":"Andrés González","w":"Andrés Dionicio Moreno González","pos":"FW","pais":"Colômbia","flag":"🇨🇴","obs":"emprestado por Amazônia Independente","g":"base","foto":""},
-{"no":"62","nome":"Rafael","w":"Rafael Soares de Sousa","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
-{"no":"64","nome":"Paulo Henrique","w":"Paulo Henrique Pena Andrade","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
-{"no":"65","nome":"Miguel","w":"Miguel Pereira do Espírito Santo","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
 {"no":"","nome":"Kadu","w":"Kadu (footballer, born 2005)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Botafogo até 31/12/2026","g":"emprestados","foto":""}
 ]}

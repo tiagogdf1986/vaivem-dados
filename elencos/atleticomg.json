@@ -1,4 +1,4 @@
-{"v":1,"clube":"Atlético-MG","editado":"2026-12-14T14:59:26Z","conferido":"13/09/2026","jogadores":[
+{"v":1,"clube":"Atlético-MG","editado":"2026-12-28T20:47:46Z","conferido":"13/09/2026","jogadores":[
 {"no":"1","nome":"Gabriel Delfim","w":"Gabriel Delfim","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"2","nome":"Natanael","w":"Natanael (footballer, born 2002)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Natanael_-_Brasileir%C3%A3o_S%C3%A9rie_A-_Bragantino_4_x_2_Coritiba_-_52151863841_%28cropped%29.jpg/120px-Natanael_-_Brasileir%C3%A3o_S%C3%A9rie_A-_Bragantino_4_x_2_Coritiba_-_52151863841_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"3","nome":"Léo Duarte","w":"Léo Duarte","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/L%C3%A9o_Duarte_Basaksehir_%28cropped%29.jpg/120px-L%C3%A9o_Duarte_Basaksehir_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
@@ -40,8 +40,9 @@
 {"no":"58","nome":"Eric Soares","w":"Eric Soares","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
 {"no":"59","nome":"Gabriel Veneno","w":"Gabriel Veneno","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
 {"no":"","nome":"Vitor Gabriel","w":"Vitor Gabriel (footballer, born 2006)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Caxias até 31/10/2026","g":"emprestados","foto":""},
-{"no":"","nome":"Rômulo","w":"Rômulo Helberte Pereira Júnior","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Criciúma até 31/03/2027","g":"emprestados","foto":""},
+{"no":"","nome":"Rômulo Júnior","w":"Rômulo (footballer, born 2004)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Criciúma até 31/03/2027","g":"emprestados","foto":""},
 {"no":"","nome":"Iván Román","w":"Iván Román","pos":"DF","pais":"Chile","flag":"🇨🇱","obs":"emprestado a Colo-Colo até 30/06/2027","g":"emprestados","foto":""},
+{"no":"","nome":"Maykon Jesus","w":"Maykon Jesus","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Novorizontino até 30/11/2026","g":"emprestados","foto":""},
 {"no":"","nome":"Daniel Penha","w":"Daniel Penha","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Avaí até 31/12/2026","g":"emprestados","foto":""},
 {"no":"","nome":"David Kauã","w":"David Kauã","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Cianorte até 31/12/2026","g":"emprestados","foto":""},
 {"no":"","nome":"Gabriel Menino","w":"Gabriel Menino","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Santos até 31/12/2026","g":"emprestados","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Gabriel-Menino-Palmeiras-Athletico-jul-2022_%28cropped%29.jpg/120px-Gabriel-Menino-Palmeiras-Athletico-jul-2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
@@ -50,7 +51,7 @@
 {"no":"","nome":"Robert Santos","w":"Robert Santos (footballer)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Chapecoense até 31/12/2026","g":"emprestados","foto":""},
 {"no":"","nome":"Fausto Vera","w":"Fausto Vera","pos":"MF","pais":"Argentina","flag":"🇦🇷","obs":"emprestado a River Plate até 31/12/2026","g":"emprestados","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_03.jpg/120px-Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"","nome":"Patrick","w":"Patrick (footballer, born 2004)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Red Bull Bragantino até 30/04/2027","g":"emprestados","foto":""},
-{"no":"","nome":"Paulo Vitor","w":"Paulo Vitor (footballer, born 2004)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Avaí até 31/12/2026","g":"emprestados","foto":""},
+{"no":"","nome":"Paulo Vitor","w":"Paulo Vitor (footballer, born 2004)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Criciúma até 31/12/2027","g":"emprestados","foto":""},
 {"no":"","nome":"Cadu","w":"Cadu (footballer, born 2004)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Goiás até 31/12/2026","g":"emprestados","foto":""},
 {"no":"","nome":"Caio Maia","w":"Caio Maia","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Londrina até 31/12/2026","g":"emprestados","foto":""},
 {"no":"","nome":"João Marcelo","w":"João Marcelo (footballer, born 2005)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Shabab Al Ahli até 31/12/2026","g":"emprestados","foto":""},
