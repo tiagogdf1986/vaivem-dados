@@ -1,9 +1,8 @@
-{"v":1,"clube":"Operário-PR","editado":"2026-12-25T21:21:21Z","conferido":"25/12/2026","jogadores":[
+{"v":1,"clube":"Operário-PR","editado":"2026-12-29T07:07:13Z","conferido":"29/12/2026","jogadores":[
 {"no":"1","nome":"Elias Curzel","w":"Elias (footballer, born 1995)","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"2","nome":"Mikael Doka","w":"Mikael Doka","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"4","nome":"William Klaus","w":"William Klaus","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/KlausInter2017.jpg/120px-KlausInter2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"5","nome":"Índio","w":"Bruno Aparecido Reis Ezequiel","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
-{"no":"6","nome":"Moraes Júnior","w":"Onitlasi Moraes","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado por Goiás","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Moraes_-_Brasileir%C3%A3o_A-_Corinthians_2_x_0_Juventude_%28cropped%29.jpg/120px-Moraes_-_Brasileir%C3%A3o_A-_Corinthians_2_x_0_Juventude_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"7","nome":"Ángel Torres","w":"Ángel Torres (footballer, born 2000)","pos":"FW","pais":"Colômbia","flag":"🇨🇴","obs":"emprestado por Dynamo Kyiv","g":"principal","foto":""},
 {"no":"9","nome":"Vinícius Mingotti","w":"Vinícius Mingotti","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"10","nome":"Gabriel Boschilia","w":"Gabriel Boschilia","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"capitão","g":"principal","foto":""},
@@ -26,6 +25,10 @@
 {"no":"43","nome":"Joseph","w":"Joseph Mauricio de Oliveira Figueiredo","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"77","nome":"Maxwell","w":"Maxwell (footballer, born 1995)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"92","nome":"Pablo","w":"Pablo (footballer, born 1992)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
+{"no":"","nome":"Jhan Pool Torres","w":"Jhan Pool Torres","pos":"DF","pais":"Colômbia","flag":"🇨🇴","obs":"","g":"principal","foto":""},
+{"no":"","nome":"Marlon","w":"Marlon (footballer, born 1990)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Marlon-Juventude-Corinthians-jun-2022.jpg/120px-Marlon-Juventude-Corinthians-jun-2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
+{"no":"","nome":"Raynan","w":"Raynan Martins de Souza","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
+{"no":"","nome":"Udeh Clinton","w":"Udeh Clinton","pos":"FW","pais":"Nigéria","flag":"🇳🇬","obs":"","g":"principal","foto":""},
 {"no":"","nome":"Rodrigo Rodrigues","w":"Rodrigo Farofa","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"","nome":"Diogo Mateus","w":"Diogo Mateus de Almeida Rodrigues Maciel","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Botafogo PB até 30/11/2026","g":"emprestados","foto":""},
 {"no":"","nome":"Juan Zuluaga","w":"Juan Zuluaga","pos":"MF","pais":"Colômbia","flag":"🇨🇴","obs":"emprestado a Juventus-SP até 08/03/2027","g":"emprestados","foto":""}

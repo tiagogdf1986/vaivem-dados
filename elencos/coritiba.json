@@ -1,4 +1,4 @@
-{"v":1,"clube":"Coritiba","editado":"2026-12-27T06:59:05Z","conferido":"27/12/2026","jogadores":[
+{"v":1,"clube":"Coritiba","editado":"2026-12-29T06:59:23Z","conferido":"27/12/2026","jogadores":[
 {"no":"1","nome":"Pedro Morisco","w":"Pedro Morisco","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"2","nome":"Tinga","w":"Tinga (footballer, born 1993)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sulamericana_CUP_2023_Semifinal_-_Corinthians_x_Fortaleza-CE_%2853554974279%29.jpg/120px-Sulamericana_CUP_2023_Semifinal_-_Corinthians_x_Fortaleza-CE_%2853554974279%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"3","nome":"Maicon","w":"Maicon (footballer, born September 1988)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Maicon-Santos-jul-2022.jpg/120px-Maicon-Santos-jul-2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
@@ -37,9 +37,8 @@
 {"no":"","nome":"Jamerson Bahia","w":"Jamerson Bahia","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Vitória até 31/12/2026","g":"emprestados","foto":""},
 {"no":"","nome":"João Almeida","w":"João Almeida (footballer, born 2006)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Le Mans até 30/06/2027","g":"emprestados","foto":""},
 {"no":"","nome":"Lucas Perez","w":"","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Independiente Juniors até 31/12/2026","g":"emprestados","foto":""},
-{"no":"","nome":"Thalisson Gabriel","w":"Thalisson Gabriel","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Ceará até 31/12/2026","g":"emprestados","foto":""},
+{"no":"","nome":"Thalisson","w":"Thalisson Gabriel","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Ceará até 31/12/2026","g":"emprestados","foto":""},
 {"no":"","nome":"Geovane Meurer","w":"","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Londrina até 30/11/2026","g":"emprestados","foto":""},
-{"no":"","nome":"Matheus Bianqui","w":"Matheus Bianqui","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Novorizontino até 30/11/2026","g":"emprestados","foto":""},
 {"no":"","nome":"Brayan","w":"","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Independiente Juniors até 31/12/2026","g":"emprestados","foto":""},
 {"no":"","nome":"Enzo Vagner","w":"Enzo Vagner","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Le Mans até 30/06/2027","g":"emprestados","foto":""},
 {"no":"","nome":"Iury Castilho","w":"Iury Castilho","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Sport Recife até 30/11/2026","g":"emprestados","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Iury.jpg/120px-Iury.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"}
