@@ -1,4 +1,4 @@
-{"v":1,"clube":"Ceará","editado":"2026-12-28T20:40:12Z","conferido":"28/12/2026","jogadores":[
+{"v":1,"clube":"Ceará","editado":"2026-12-29T15:46:15Z","conferido":"29/12/2026","jogadores":[
 {"no":"1","nome":"Richard","w":"Richard (footballer, born 1991)","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"3rd capitão","g":"principal","foto":""},
 {"no":"2","nome":"Rafael Ramos","w":"Rafael Ramos (footballer)","pos":"DF","pais":"Portugal","flag":"🇵🇹","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rafael-Ramos-Corinthians-Juventude-jul-2022.jpg/120px-Rafael-Ramos-Corinthians-Juventude-jul-2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"3","nome":"Thalisson","w":"Thalisson Gabriel","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado por Coritiba","g":"principal","foto":""},
@@ -27,6 +27,7 @@
 {"no":"99","nome":"Lucca","w":"Lucca (footballer, born 2003)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Lucca_at_Internacional_in_2024.png/120px-Lucca_at_Internacional_in_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"","nome":"Igor Bohn","w":"Igor Bohn","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Botafogo-SP_x_Ava%C3%AD_-_2023_-_Igor_Bohn_%28cropped%29.jpg/120px-Botafogo-SP_x_Ava%C3%AD_-_2023_-_Igor_Bohn_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"","nome":"Luan Polli","w":"Luan Polli","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Luan_Polli.png/120px-Luan_Polli.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
+{"no":"","nome":"Kauê Leonardo","w":"","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"","nome":"Kaique Rocha","w":"Kaique Rocha","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"","nome":"Miranda","w":"Miranda (footballer, born 2000)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"","nome":"Marlon","w":"Marlon (footballer, born 1994)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},

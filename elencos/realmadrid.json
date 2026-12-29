@@ -1,4 +1,4 @@
-{"v":1,"clube":"Real Madrid","editado":"2026-12-28T14:43:15Z","conferido":"02/09/2026","jogadores":[
+{"v":1,"clube":"Real Madrid","editado":"2026-12-29T10:26:09Z","conferido":"02/09/2026","jogadores":[
 {"no":"1","nome":"Thibaut Courtois","w":"Thibaut Courtois","pos":"GK","pais":"Bélgica","flag":"🇧🇪","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Thibaut_Courtois_Belgium_v_USA_6_July_2026-076_%28cropped%29.jpg/120px-Thibaut_Courtois_Belgium_v_USA_6_July_2026-076_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"2","nome":"Raúl Asencio","w":"Raúl Asencio (footballer, born 2003)","pos":"DF","pais":"Espanha","flag":"🇪🇸","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Raul-Asencio-Real-Madrid-2025.jpg/120px-Raul-Asencio-Real-Madrid-2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"3","nome":"Éder Militão","w":"Éder Militão","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Eder_Militao_2021.jpg/120px-Eder_Militao_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
@@ -24,11 +24,10 @@
 {"no":"23","nome":"Ferland Mendy","w":"Ferland Mendy","pos":"DF","pais":"França","flag":"🇫🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ofrenda_de_la_Liga_y_la_Champions-49-L.Mill%C3%A1n_%2852109311048%29_%28Ferland_Mendy%29.jpg/120px-Ofrenda_de_la_Liga_y_la_Champions-49-L.Mill%C3%A1n_%2852109311048%29_%28Ferland_Mendy%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"24","nome":"Denzel Dumfries","w":"Denzel Dumfries","pos":"DF","pais":"Holanda","flag":"🇳🇱","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Edison_ndreca_inter_egnati_%28cropped_Denzel_Dumfries%29.jpg/120px-Edison_ndreca_inter_egnati_%28cropped_Denzel_Dumfries%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"25","nome":"Yan Diomande","w":"Yan Diomande","pos":"FW","pais":"Costa do Marfim","flag":"🇨🇮","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-17_%28cropped%29.jpg/120px-Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-17_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
-{"no":"27","nome":"Thiago Pitarch","w":"Thiago Pitarch","pos":"MF","pais":"Espanha","flag":"🇪🇸","obs":"","g":"principal","foto":""},
 {"no":"26","nome":"Sergio Mestre","w":"Sergio Mestre (footballer)","pos":"GK","pais":"Espanha","flag":"🇪🇸","obs":"","g":"base","foto":""},
 {"no":"28","nome":"Jesús Fortea","w":"Jesús Fortea","pos":"DF","pais":"Espanha","flag":"🇪🇸","obs":"","g":"base","foto":""},
 {"no":"29","nome":"Jorge Cestero","w":"Jorge Cestero","pos":"MF","pais":"Espanha","flag":"🇪🇸","obs":"","g":"base","foto":""},
-{"no":"30","nome":"Joan Martínez","w":"Joan Martínez","pos":"DF","pais":"Espanha","flag":"🇪🇸","obs":"","g":"base","foto":""},
+{"no":"30","nome":"Joan Martínez","w":"Joan Martínez (footballer, born 2007)","pos":"DF","pais":"Espanha","flag":"🇪🇸","obs":"","g":"base","foto":""},
 {"no":"31","nome":"Javi Navarro","w":"Javi Navarro (footballer, born 2007)","pos":"GK","pais":"Espanha","flag":"🇪🇸","obs":"","g":"base","foto":""},
 {"no":"32","nome":"Diego Lacosta","w":"Diego Lacosta Villalba","pos":"MF","pais":"Espanha","flag":"🇪🇸","obs":"","g":"base","foto":""},
 {"no":"33","nome":"Mario Rivas","w":"Mario Rivas (footballer, born 2007)","pos":"DF","pais":"Espanha","flag":"🇪🇸","obs":"","g":"base","foto":""},
@@ -39,5 +38,6 @@
 {"no":"39","nome":"Illia Voloshyn","w":"Illia Voloshyn","pos":"GK","pais":"Ucrânia","flag":"🇺🇦","obs":"","g":"base","foto":""},
 {"no":"40","nome":"Oscar Naasei","w":"Oscar Naasei","pos":"DF","pais":"Gana","flag":"🇬🇭","obs":"","g":"base","foto":""},
 {"no":"41","nome":"Ángel Carvajal","w":"Ángel Carvajal (footballer)","pos":"FW","pais":"Espanha","flag":"🇪🇸","obs":"","g":"base","foto":""},
+{"no":"27","nome":"Thiago Pitarch","w":"Thiago Pitarch","pos":"MF","pais":"Espanha","flag":"🇪🇸","obs":"emprestado a Racing Santander até 30/06/2027","g":"emprestados","foto":""},
 {"no":"30","nome":"Franco Mastantuono","w":"Franco Mastantuono","pos":"FW","pais":"Argentina","flag":"🇦🇷","obs":"emprestado a Fiorentina até 30/06/2027","g":"emprestados","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Franco_Mastantuono_in_2025_%28cropped%29.jpg/120px-Franco_Mastantuono_in_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"}
 ]}
