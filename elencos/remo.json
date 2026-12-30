@@ -1,4 +1,4 @@
-{"v":1,"clube":"Remo","editado":"2026-12-28T20:16:15Z","conferido":"17/12/2026","jogadores":[
+{"v":1,"clube":"Remo","editado":"2026-12-30T21:29:03Z","conferido":"30/12/2026","jogadores":[
 {"no":"4","nome":"Matheus Felipe","w":"Matheus Felipe (footballer, born 1998)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"7","nome":"Jajá","w":"Jajá Silva","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"9","nome":"Ítalo Carvalho","w":"Ítalo Carvalho","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
@@ -15,6 +15,7 @@
 {"no":"79","nome":"Marcelinho","w":"Marcelinho (footballer, born July 1998)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"88","nome":"Marcelo Rangel","w":"Marcelo Rangel","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Marcelo_Rangel.jpg/120px-Marcelo_Rangel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"94","nome":"Ygor Vinhas","w":"Ygor Vinhas","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
+{"no":"","nome":"Marcinho","w":"Marcinho (footballer, born June 1995)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/S%C3%A3o_Paulo_posa_para_foto_antes_da_partida_em_que_o_Tricolor_enfrentou_o_Santos%2C_na_Vila_Belmiro%2C_pelo_Campeoanto_Brasileiro_%2835788727486%29_-_Marcinho.jpg/120px-S%C3%A3o_Paulo_posa_para_foto_antes_da_partida_em_que_o_Tricolor_enfrentou_o_Santos%2C_na_Vila_Belmiro%2C_pelo_Campeoanto_Brasileiro_%2835788727486%29_-_Marcinho.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"20","nome":"Andrés González","w":"Andrés Dionicio Moreno González","pos":"FW","pais":"Colômbia","flag":"🇨🇴","obs":"emprestado por Amazônia Independente","g":"base","foto":""},
 {"no":"","nome":"Kadu","w":"Kadu (footballer, born 2005)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Botafogo até 31/12/2026","g":"emprestados","foto":""}
 ]}
