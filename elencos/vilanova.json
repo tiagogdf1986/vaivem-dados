@@ -1,4 +1,4 @@
-{"v":1,"clube":"Vila Nova","editado":"2026-12-29T21:34:13Z","conferido":"28/12/2026","jogadores":[
+{"v":1,"clube":"Vila Nova","editado":"2027-01-01T19:40:23Z","conferido":"01/01/2027","jogadores":[
 {"no":"1","nome":"Helton Leite","w":"Helton Leite","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Helton_Leite_2020.png/120px-Helton_Leite_2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"3","nome":"Tiago Pagnussat","w":"Tiago Pagnussat","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"4","nome":"Douglas Mendes","w":"Douglas Mendes (footballer, born 2004)","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/FC_Liefering_gegen_FC_Admira_Wacker_M%C3%B6dling_%282023-10-09%29_09.jpg/120px-FC_Liefering_gegen_FC_Admira_Wacker_M%C3%B6dling_%282023-10-09%29_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
@@ -16,6 +16,7 @@
 {"no":"31","nome":"Dodô","w":"Dodô (footballer, born 1994)","pos":"MF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"49","nome":"Dellatorre","w":"Dellatorre","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Dellatorre.jpg/120px-Dellatorre.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"","nome":"Breno Bora","w":"","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
+{"no":"","nome":"Maílton","w":"Maílton","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado por São Paulo","g":"principal","foto":""},
 {"no":"","nome":"César Martins","w":"César Martins","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
 {"no":"","nome":"Lucas Rodrigues","w":"","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"emprestado por Santa Cruz de Natal","g":"principal","foto":""},
 {"no":"","nome":"Eduardo Ribeiro","w":"","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
@@ -24,6 +25,7 @@
 {"no":"","nome":"André Luis","w":"André Luis (footballer, born 1994)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Andr%C3%A9_Luis_%28footballer%2C_born_1994%29_2024-08-04_%28cropped%29.jpg/120px-Andr%C3%A9_Luis_%28footballer%2C_born_1994%29_2024-08-04_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"","nome":"Fabinho","w":"Fabinho (footballer, born 1999)","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Botafogo-SP_1x1_Am%C3%A9rica-MG_04_-_Fabinho.jpg/120px-Botafogo-SP_1x1_Am%C3%A9rica-MG_04_-_Fabinho.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"","nome":"Kaká","w":"","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"principal","foto":""},
+{"no":"","nome":"Renan Peixoto","w":"Renan Peixoto","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"emprestado por Athletico Paranaense","g":"principal","foto":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Treino_AD_S%C3%A3o_Caetano_-_06-02-2021_-_Renan_%28cropped%29.jpg/120px-Treino_AD_S%C3%A3o_Caetano_-_06-02-2021_-_Renan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"},
 {"no":"","nome":"Samuel Lucas","w":"","pos":"DF","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
 {"no":"","nome":"Gustavo Puskas","w":"","pos":"FW","pais":"Brasil","flag":"🇧🇷","obs":"","g":"base","foto":""},
 {"no":"","nome":"Halls","w":"Halls (footballer)","pos":"GK","pais":"Brasil","flag":"🇧🇷","obs":"emprestado a Kyoto Sanga até 30/06/2027","g":"emprestados","foto":""},
